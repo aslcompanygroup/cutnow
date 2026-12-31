@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20281f">
+  <meta name="description" content="Encuentra profesionales de belleza, consulta horarios disponibles y prueba tu próximo look con inteligencia artificial.">
+  <meta property="og:title" content="CutNow — Tu estilo, a tu ritmo">
+  <meta property="og:description" content="Descubre servicios de belleza, reserva citas y explora herramientas de IA.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <title>CutNow — Tu estilo, a tu ritmo</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  <link rel="alternate" hreflang="en" href="https://aslcompanygroup.github.io/cutnow/en.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://aslcompanygroup.github.io/cutnow/index.html">
+  <link rel="alternate" hreflang="es" href="https://aslcompanygroup.github.io/cutnow/es.html">
+  <style>
+    .languages{display:flex;align-items:center;gap:2px;order:2}
+    .languages a{display:grid;place-items:center;width:42px;height:42px;border-radius:12px}
+    .languages a:hover{background:#e6e9de}
+    .languages a[aria-current]{background:var(--lime);box-shadow:inset 0 0 0 1px #869d48}
+    .languages svg{border-radius:3px;box-shadow:0 0 0 1px #0002}
+    .menu{order:3}
+    .nav-cta{order:1}
+    .navwrap{gap:12px}
+    .header nav{gap:18px}
+    .hero-copy,.feature-grid article,.business-grid>*{min-width:0;overflow-wrap:anywhere}
+    @media(max-width:990px){.nav-cta{display:none}}
+    @media(max-width:800px){
+      .navwrap{padding:10px 12px;gap:6px}
+      .languages{margin-left:auto}
+      .menu{display:block;cursor:pointer;margin:0;padding:10px}
+      .header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:14px;box-shadow:0 15px 25px #0001;flex-direction:column;gap:0}
+      .header nav.open{display:flex}
+      .header nav a{padding:12px 8px;border-bottom:1px solid var(--line)}
+    }
+    @media(max-width:370px){
+      .navwrap .brand{font-size:23px;gap:5px}
+      .navwrap .brand img{width:26px;height:26px}
+      .languages a{width:36px}
+      .hero h1{font-size:46px}
+    }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      function syncLinks() {
+        document.querySelectorAll('.languages a').forEach(link => {
+          link.hash = location.hash;
+        });
+      }
+      syncLinks();
+      window.addEventListener('hashchange', syncLinks);
+    });
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="header">
+    <div class="navwrap">
+      <a class="brand" href="#home" aria-label="Inicio de CutNow"><img src="assets/logo.png" alt="" width="40" height="40"><span>cutnow<span class="period">.</span></span></a>
+      <div class="languages" role="group" aria-label="Idioma">
+<a data-lang="en" aria-label="English — United States" title="English" href="en.html" hreflang="en" lang="en"><span aria-hidden="true"><svg class="language-flag" xmlns="http://www.w3.org/2000/svg" width="28" height="20" viewBox="0 0 100 70" aria-hidden="true" focusable="false" style="display:block;width:28px;height:20px"><path fill="#fff" d="M0 0h100v70H0z"></path><path fill="#B22234" d="M0 0h100v5.384615384615385H0z"></path><path fill="#B22234" d="M0 10.76923076923077h100v5.384615384615385H0z"></path><path fill="#B22234" d="M0 21.53846153846154h100v5.384615384615385H0z"></path><path fill="#B22234" d="M0 32.30769230769231h100v5.384615384615385H0z"></path><path fill="#B22234" d="M0 43.07692307692308h100v5.384615384615385H0z"></path><path fill="#B22234" d="M0 53.84615384615385h100v5.384615384615385H0z"></path><path fill="#B22234" d="M0 64.61538461538461h100v5.384615384615385H0z"></path><path fill="#3C3B6E" d="M0 0h40v37.7H0z"></path><g fill="#fff"><polygon points="3.20,0.85 3.60,1.95 4.77,1.99 3.85,2.71 4.17,3.83 3.20,3.18 2.23,3.83 2.55,2.71 1.63,1.99 2.80,1.95"></polygon><polygon points="9.40,0.85 9.80,1.95 10.97,1.99 10.05,2.71 10.37,3.83 9.40,3.18 8.43,3.83 8.75,2.71 7.83,1.99 9.00,1.95"></polygon><polygon points="15.60,0.85 16.00,1.95 17.17,1.99 16.25,2.71 16.57,3.83 15.60,3.18 14.63,3.83 14.95,2.71 14.03,1.99 15.20,1.95"></polygon><polygon points="21.80,0.85 22.20,1.95 23.37,1.99 22.45,2.71 22.77,3.83 21.80,3.18 20.83,3.83 21.15,2.71 20.23,1.99 21.40,1.95"></polygon><polygon points="28.00,0.85 28.40,1.95 29.57,1.99 28.65,2.71 28.97,3.83 28.00,3.18 27.03,3.83 27.35,2.71 26.43,1.99 27.60,1.95"></polygon><polygon points="34.20,0.85 34.60,1.95 35.77,1.99 34.85,2.71 35.17,3.83 34.20,3.18 33.23,3.83 33.55,2.71 32.63,1.99 33.80,1.95"></polygon><polygon points="6.30,4.30 6.70,5.40 7.87,5.44 6.95,6.16 7.27,7.28 6.30,6.63 5.33,7.28 5.65,6.16 4.73,5.44 5.90,5.40"></polygon><polygon points="12.50,4.30 12.90,5.40 14.07,5.44 13.15,6.16 13.47,7.28 12.50,6.63 11.53,7.28 11.85,6.16 10.93,5.44 12.10,5.40"></polygon><polygon points="18.70,4.30 19.10,5.40 20.27,5.44 19.35,6.16 19.67,7.28 18.70,6.63 17.73,7.28 18.05,6.16 17.13,5.44 18.30,5.40"></polygon><polygon points="24.90,4.30 25.30,5.40 26.47,5.44 25.55,6.16 25.87,7.28 24.90,6.63 23.93,7.28 24.25,6.16 23.33,5.44 24.50,5.40"></polygon><polygon points="31.10,4.30 31.50,5.40 32.67,5.44 31.75,6.16 32.07,7.28 31.10,6.63 30.13,7.28 30.45,6.16 29.53,5.44 30.70,5.40"></polygon><polygon points="3.20,7.75 3.60,8.85 4.77,8.89 3.85,9.61 4.17,10.73 3.20,10.08 2.23,10.73 2.55,9.61 1.63,8.89 2.80,8.85"></polygon><polygon points="9.40,7.75 9.80,8.85 10.97,8.89 10.05,9.61 10.37,10.73 9.40,10.08 8.43,10.73 8.75,9.61 7.83,8.89 9.00,8.85"></polygon><polygon points="15.60,7.75 16.00,8.85 17.17,8.89 16.25,9.61 16.57,10.73 15.60,10.08 14.63,10.73 14.95,9.61 14.03,8.89 15.20,8.85"></polygon><polygon points="21.80,7.75 22.20,8.85 23.37,8.89 22.45,9.61 22.77,10.73 21.80,10.08 20.83,10.73 21.15,9.61 20.23,8.89 21.40,8.85"></polygon><polygon points="28.00,7.75 28.40,8.85 29.57,8.89 28.65,9.61 28.97,10.73 28.00,10.08 27.03,10.73 27.35,9.61 26.43,8.89 27.60,8.85"></polygon><polygon points="34.20,7.75 34.60,8.85 35.77,8.89 34.85,9.61 35.17,10.73 34.20,10.08 33.23,10.73 33.55,9.61 32.63,8.89 33.80,8.85"></polygon><polygon points="6.30,11.20 6.70,12.30 7.87,12.34 6.95,13.06 7.27,14.18 6.30,13.53 5.33,14.18 5.65,13.06 4.73,12.34 5.90,12.30"></polygon><polygon points="12.50,11.20 12.90,12.30 14.07,12.34 13.15,13.06 13.47,14.18 12.50,13.53 11.53,14.18 11.85,13.06 10.93,12.34 12.10,12.30"></polygon><polygon points="18.70,11.20 19.10,12.30 20.27,12.34 19.35,13.06 19.67,14.18 18.70,13.53 17.73,14.18 18.05,13.06 17.13,12.34 18.30,12.30"></polygon><polygon points="24.90,11.20 25.30,12.30 26.47,12.34 25.55,13.06 25.87,14.18 24.90,13.53 23.93,14.18 24.25,13.06 23.33,12.34 24.50,12.30"></polygon><polygon points="31.10,11.20 31.50,12.30 32.67,12.34 31.75,13.06 32.07,14.18 31.10,13.53 30.13,14.18 30.45,13.06 29.53,12.34 30.70,12.30"></polygon><polygon points="3.20,14.65 3.60,15.75 4.77,15.79 3.85,16.51 4.17,17.63 3.20,16.98 2.23,17.63 2.55,16.51 1.63,15.79 2.80,15.75"></polygon><polygon points="9.40,14.65 9.80,15.75 10.97,15.79 10.05,16.51 10.37,17.63 9.40,16.98 8.43,17.63 8.75,16.51 7.83,15.79 9.00,15.75"></polygon><polygon points="15.60,14.65 16.00,15.75 17.17,15.79 16.25,16.51 16.57,17.63 15.60,16.98 14.63,17.63 14.95,16.51 14.03,15.79 15.20,15.75"></polygon><polygon points="21.80,14.65 22.20,15.75 23.37,15.79 22.45,16.51 22.77,17.63 21.80,16.98 20.83,17.63 21.15,16.51 20.23,15.79 21.40,15.75"></polygon><polygon points="28.00,14.65 28.40,15.75 29.57,15.79 28.65,16.51 28.97,17.63 28.00,16.98 27.03,17.63 27.35,16.51 26.43,15.79 27.60,15.75"></polygon><polygon points="34.20,14.65 34.60,15.75 35.77,15.79 34.85,16.51 35.17,17.63 34.20,16.98 33.23,17.63 33.55,16.51 32.63,15.79 33.80,15.75"></polygon><polygon points="6.30,18.10 6.70,19.20 7.87,19.24 6.95,19.96 7.27,21.08 6.30,20.43 5.33,21.08 5.65,19.96 4.73,19.24 5.90,19.20"></polygon><polygon points="12.50,18.10 12.90,19.20 14.07,19.24 13.15,19.96 13.47,21.08 12.50,20.43 11.53,21.08 11.85,19.96 10.93,19.24 12.10,19.20"></polygon><polygon points="18.70,18.10 19.10,19.20 20.27,19.24 19.35,19.96 19.67,21.08 18.70,20.43 17.73,21.08 18.05,19.96 17.13,19.24 18.30,19.20"></polygon><polygon points="24.90,18.10 25.30,19.20 26.47,19.24 25.55,19.96 25.87,21.08 24.90,20.43 23.93,21.08 24.25,19.96 23.33,19.24 24.50,19.20"></polygon><polygon points="31.10,18.10 31.50,19.20 32.67,19.24 31.75,19.96 32.07,21.08 31.10,20.43 30.13,21.08 30.45,19.96 29.53,19.24 30.70,19.20"></polygon><polygon points="3.20,21.55 3.60,22.65 4.77,22.69 3.85,23.41 4.17,24.53 3.20,23.88 2.23,24.53 2.55,23.41 1.63,22.69 2.80,22.65"></polygon><polygon points="9.40,21.55 9.80,22.65 10.97,22.69 10.05,23.41 10.37,24.53 9.40,23.88 8.43,24.53 8.75,23.41 7.83,22.69 9.00,22.65"></polygon><polygon points="15.60,21.55 16.00,22.65 17.17,22.69 16.25,23.41 16.57,24.53 15.60,23.88 14.63,24.53 14.95,23.41 14.03,22.69 15.20,22.65"></polygon><polygon points="21.80,21.55 22.20,22.65 23.37,22.69 22.45,23.41 22.77,24.53 21.80,23.88 20.83,24.53 21.15,23.41 20.23,22.69 21.40,22.65"></polygon><polygon points="28.00,21.55 28.40,22.65 29.57,22.69 28.65,23.41 28.97,24.53 28.00,23.88 27.03,24.53 27.35,23.41 26.43,22.69 27.60,22.65"></polygon><polygon points="34.20,21.55 34.60,22.65 35.77,22.69 34.85,23.41 35.17,24.53 34.20,23.88 33.23,24.53 33.55,23.41 32.63,22.69 33.80,22.65"></polygon><polygon points="6.30,25.00 6.70,26.10 7.87,26.14 6.95,26.86 7.27,27.98 6.30,27.33 5.33,27.98 5.65,26.86 4.73,26.14 5.90,26.10"></polygon><polygon points="12.50,25.00 12.90,26.10 14.07,26.14 13.15,26.86 13.47,27.98 12.50,27.33 11.53,27.98 11.85,26.86 10.93,26.14 12.10,26.10"></polygon><polygon points="18.70,25.00 19.10,26.10 20.27,26.14 19.35,26.86 19.67,27.98 18.70,27.33 17.73,27.98 18.05,26.86 17.13,26.14 18.30,26.10"></polygon><polygon points="24.90,25.00 25.30,26.10 26.47,26.14 25.55,26.86 25.87,27.98 24.90,27.33 23.93,27.98 24.25,26.86 23.33,26.14 24.50,26.10"></polygon><polygon points="31.10,25.00 31.50,26.10 32.67,26.14 31.75,26.86 32.07,27.98 31.10,27.33 30.13,27.98 30.45,26.86 29.53,26.14 30.70,26.10"></polygon><polygon points="3.20,28.45 3.60,29.55 4.77,29.59 3.85,30.31 4.17,31.43 3.20,30.78 2.23,31.43 2.55,30.31 1.63,29.59 2.80,29.55"></polygon><polygon points="9.40,28.45 9.80,29.55 10.97,29.59 10.05,30.31 10.37,31.43 9.40,30.78 8.43,31.43 8.75,30.31 7.83,29.59 9.00,29.55"></polygon><polygon points="15.60,28.45 16.00,29.55 17.17,29.59 16.25,30.31 16.57,31.43 15.60,30.78 14.63,31.43 14.95,30.31 14.03,29.59 15.20,29.55"></polygon><polygon points="21.80,28.45 22.20,29.55 23.37,29.59 22.45,30.31 22.77,31.43 21.80,30.78 20.83,31.43 21.15,30.31 20.23,29.59 21.40,29.55"></polygon><polygon points="28.00,28.45 28.40,29.55 29.57,29.59 28.65,30.31 28.97,31.43 28.00,30.78 27.03,31.43 27.35,30.31 26.43,29.59 27.60,29.55"></polygon><polygon points="34.20,28.45 34.60,29.55 35.77,29.59 34.85,30.31 35.17,31.43 34.20,30.78 33.23,31.43 33.55,30.31 32.63,29.59 33.80,29.55"></polygon></g></svg></span></a>
+<a data-lang="pt" aria-label="Português — Brasil" title="Português" href="index.html" hreflang="pt-BR" lang="pt-BR"><span aria-hidden="true"><svg class="language-flag" xmlns="http://www.w3.org/2000/svg" width="28" height="20" viewBox="0 0 100 70" aria-hidden="true" focusable="false" style="display:block;width:28px;height:20px"><path fill="#009739" d="M0 0h100v70H0z"></path><path fill="#FFDF00" d="m50 8 42 27-42 27L8 35z"></path><circle fill="#002776" cx="50" cy="35" r="17.5"></circle><path fill="none" stroke="#fff" stroke-width="3" d="M33 31q18-3 33 11"></path><g fill="#fff"><circle cx="45" cy="43" r="1"></circle><circle cx="54" cy="48" r="1"></circle><circle cx="60" cy="43" r="1"></circle><circle cx="49" cy="38" r=".8"></circle><circle cx="54" cy="28" r=".8"></circle></g></svg></span></a>
+<a aria-current="page" data-lang="es" href="es.html" hreflang="es" lang="es" aria-label="Español" title="Español"><span aria-hidden="true"><svg class="language-flag" xmlns="http://www.w3.org/2000/svg" width="28" height="20" viewBox="0 0 100 70" aria-hidden="true" focusable="false" style="display:block;width:28px;height:20px"><path fill="#AA151B" d="M0 0h100v70H0z"></path><path fill="#F1BF00" d="M0 17.5h100v35H0z"></path></svg></span></a>
+      </div>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menú"><span></span><span></span><span></span></button>
+      <nav id="navigation" aria-label="Navegación principal">
+        <a href="#clientes">Para ti</a><a href="#profissionais">Para negocios</a><a href="#inteligencia">CutNow AI</a><a href="#faq">FAQ</a>
+      </nav>
+      <a class="nav-cta" href="#parceiros">Únete a CutNow <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="launch"><span></span> Próximamente</div>
+          <h1>Tu estilo.<br><em>A tu ritmo.</em></h1>
+          <p>Encuentra profesionales de belleza, consulta horarios disponibles y prueba tu próximo look con inteligencia artificial.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#clientes">Conoce CutNow <span>↗</span></a>
+            <a class="button ghost" href="#profissionais">Soy profesional</a>
+          </div>
+        </div>
+        <div class="phone-scene" aria-label="Vista conceptual de la app CutNow">
+          <div class="phone">
+            <div class="phone-top"><span>9:41</span><div class="island"></div><span>•••</span></div>
+            <div class="phone-content">
+              <div class="phone-head"><span>cutnow<span class="period">.</span></span><div class="avatar">C</div></div>
+              <div class="phone-caption">EXPLORA</div>
+              <h2>Tu próximo<br>look.</h2>
+              <div class="phone-photo"><img src="assets/barber.jpg" alt=""><span>Barberías</span></div>
+              <div class="phone-glass"><div class="phone-icon">ϟ</div><div><b>CutNow Instant</b><small>Busca citas cerca de ti</small></div><span>›</span></div>
+              <div class="phone-imagegrid"><div><img src="assets/salon.jpg" alt=""><b>Salones</b></div><div><img src="assets/home.jpg" alt=""><b>A domicilio</b></div></div>
+              <div class="phone-tabs"><span>⌕<small>Explorar</small></span><span>✧<small>IA</small></span><span>▦<small>Citas</small></span><span>♡<small>Favoritos</small></span></div>
+              <div class="homebar"></div>
+            </div>
+          </div>
+          <div class="floating float-a"><span>✧</span><div><b>AI Style Studio</b><small>Imagina un nuevo look</small></div></div>
+          <div class="floating float-b"><span>ϟ</span><div><b>CutNow Instant</b><small>Tu próxima cita</small></div></div>
+          <p class="mock-label">Vista ilustrativa de la app</p>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>Barberías</span><i></i><span>Salones de belleza</span><i></i><span>Profesionales independientes</span></div>
+    </section>
+
+    <section class="section" id="clientes">
+      <div class="section-heading"><div><span class="eyebrow">PARA TI</span><h2>Más opciones.<br>Menos espera.</h2></div><p>Encuentra inspiración y reserva una cita que se ajuste a tu rutina, todo en un solo lugar.</p></div>
+      <div class="category-grid">
+        <article class="category"><img src="assets/barber.jpg" alt="Profesional trabajando en una barbería" loading="lazy"><div><h3>Barberías</h3><p>Cortes, peinados y arreglos de barba.</p></div></article>
+        <article class="category"><img src="assets/salon.jpg" alt="Atención en un salón de belleza" loading="lazy"><div><h3>Salones de belleza</h3><p>Cabello, uñas y mucho más.</p></div></article>
+        <article class="category"><img src="assets/home.jpg" alt="Profesional de belleza atendiendo a un cliente" loading="lazy"><div><h3>Profesionales independientes</h3><p>Descubre profesionales y servicios cerca de ti.</p></div></article>
+      </div>
+      <div class="feature-grid">
+        <article><span class="glyph">⌕</span><h3>Smart Discovery</h3><p>Busca por servicio, ubicación, presupuesto y disponibilidad.</p></article>
+        <article><span class="glyph">ϟ</span><h3>CutNow Instant</h3><p>Encuentra citas para los próximos minutos si hay horarios disponibles.</p></article>
+        <article><span class="glyph">▦</span><h3>Reservas</h3><p>Elige un profesional, confirma el horario y consulta tus citas.</p></article>
+        <article><span class="glyph">♡</span><h3>Inspiration</h3><p>Explora portafolios, guarda a tus profesionales favoritos y descubre tu próximo look.</p></article>
+      </div>
+    </section>
+
+    <section class="ai-section" id="inteligencia">
+      <div class="ai-photo"><img src="assets/salon.jpg" alt="Estilista creando un nuevo look" loading="lazy"><div class="ai-card"><span>✧</span><strong>Style Studio</strong><small>Explora nuevos estilos con IA.</small></div></div>
+      <div class="ai-copy"><span class="eyebrow">CUTNOW AI</span><h2>La belleza se une a la IA.</h2><p>Explora ideas creativas con IA junto a tu profesional de belleza.</p>
+        <div class="ai-list"><div><b>AI Style Studio</b><p>Con tu autorización, Style Studio usa tu foto para mostrarte cómo te quedaría un nuevo estilo.</p></div><div><b>Beauty Assistant</b><p>Recibe ideas de cortes, estilos de barba y cuidados personales.</p></div><div><b>Búsqueda en lenguaje natural</b><p>Describe lo que buscas y revisa los filtros antes de consultar la disponibilidad.</p></div></div>
+        <p class="availability">Las funciones generativas requieren que el servicio de IA esté activo. Las simulaciones son ilustrativas.</p>
+      </div>
+    </section>
+
+    <section class="section business" id="profissionais">
+      <div class="section-heading"><div><span class="eyebrow">CUTNOW BUSINESS</span><h2>Dedícate a lo que mejor haces.<br>Nos encargamos de la tecnología.</h2></div><p>Organiza tu agenda, mejora tu presencia digital y consulta el rendimiento de tu negocio.</p></div>
+      <div class="business-grid">
+        <div class="dashboard-card">
+          <div class="dash-top"><strong>CutNow Business</strong><span>Resumen</span></div>
+          <div class="dash-overview"><span>Indicadores de servicio</span><div class="dash-placeholder">R$ —</div><small>Conecta tu agenda para ver tus datos.</small></div>
+          <div class="dash-stats"><div><span>Reservas</span><b>—</b></div><div><span>Horas libres</span><b>—</b></div><div><span>Clientes habituales</span><b>—</b></div></div>
+          <div class="dash-line"><span>Agenda inteligente</span><span>›</span></div><div class="dash-line"><span>AI Marketing Studio</span><span>›</span></div><div class="dash-line"><span>AI Receptionist</span><span>›</span></div>
+          <small class="dash-caption">Ejemplo de indicadores</small>
+        </div>
+        <div class="business-list"><article><span class="glyph">▦</span><div><h3>Agenda inteligente</h3><p>Gestiona reservas, cambios de horario y tu lista de espera.</p></div></article><article><span class="glyph">↗</span><div><h3>Business Intelligence</h3><p>Consulta los servicios realizados, los horarios libres y la frecuencia con la que vuelven tus clientes.</p></div></article><article><span class="glyph">✧</span><div><h3>AI Marketing Studio</h3><p>Crea borradores de campañas y contenido y revísalos antes de publicar.</p></div></article><article><span class="glyph">◌</span><div><h3>Recepcionista virtual</h3><p>Prepara respuestas y, al activar la integración con WhatsApp, comparte tus servicios y horarios disponibles.</p></div></article></div>
+      </div>
+    </section>
+
+    <section class="partner" id="parceiros">
+      <div><span class="eyebrow">ALIANZAS</span><h2>Sé parte del futuro<br>de la belleza.</h2><p>¿Tienes una barbería o un salón, o trabajas por tu cuenta? Habla con el equipo de ASLCOMPANY Group sobre cómo colaborar con CutNow.</p></div>
+      <a class="button primary" href="https://www.aslcompanygroup.com/es/" target="_blank" rel="noopener noreferrer">Habla con el equipo <span>↗</span></a>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div><span class="eyebrow">FAQ</span><h2>¿Tienes dudas?</h2><p>Conoce cómo funciona CutNow y cuándo estará disponible.</p></div>
+      <div class="faq-list">
+        <details><summary>¿Cuándo podré descargar CutNow?</summary><p>Estamos preparando el lanzamiento de la app para iOS. Publicaremos aquí el enlace de la App Store cuando esté disponible oficialmente.</p></details>
+        <details><summary>¿Cómo funciona CutNow Instant?</summary><p>CutNow Instant consulta los horarios publicados por los profesionales. La disponibilidad puede cambiar. Tu cita solo queda garantizada cuando la app confirma la reserva.</p></details>
+        <details><summary>¿CutNow también funciona para salones?</summary><p>Sí. CutNow está diseñado para barberías, salones de belleza y profesionales independientes.</p></details>
+        <details><summary>¿Cómo funcionan las herramientas de IA?</summary><p>Smart Discovery convierte tu solicitud en filtros que puedes revisar antes de consultar horarios. Con tu autorización, Style Studio usa una foto para simular un nuevo look. Estas herramientas requieren conexión a internet y un servicio de IA activo.</p></details>
+        <details><summary>¿Cómo registro mi negocio?</summary><p>Contacta con el equipo de ASLCOMPANY Group para conocer los pasos para unirte a CutNow.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-top"><a class="brand" href="#home"><img src="assets/logo.png" alt="" width="40" height="40"><span>cutnow<span class="period">.</span></span></a><div><a href="#clientes">Para ti</a><a href="#profissionais">Para negocios</a><a href="#inteligencia">IA</a><a href="support.html">Soporte</a><a href="privacy.html#es">Privacidad</a><a href="https://www.aslcompanygroup.com/es/">ASLCOMPANY Group</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> ASLCOMPANY Group.</span><span>Technology for a Better Future.</span></div></footer>
+</body>
+</html>
